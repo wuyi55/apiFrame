@@ -1,2 +1,2 @@
 requests
-pytest==4.5.0
+pytest==9.0.3
